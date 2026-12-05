@@ -1,9 +1,16 @@
+<p align="center"><img src="docs/cover.svg" alt="RegHive Windows registry research cover" width="100%"></p>
+
+**Visual guide:** The cover is an editorial project graphic. The mapping below documents the research. A new real defensive walkthrough will be added when fresh lab footage is available.
+
 # 🗄️ RegHive — Windows Registry Persistence & Execution Research Lab
 
 [![Language](https://img.shields.io/badge/Language-C%23%20%7C%20PowerShell-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20%7C%20Server-00A4EF?style=for-the-badge&logo=windows&logoColor=white)](https://microsoft.com)
 [![Mitre](https://img.shields.io/badge/MITRE%20ATT%26CK-T1547.001-orange?style=for-the-badge)](https://attack.mitre.org/techniques/T1547/001/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+
+> [!NOTE]
+> **Documentation showcase.** This repository contains research notes and demonstration media. The executable components described below are not included in the public repository.
 
 A Windows endpoint security research project and red/blue team lab exploring **Windows Registry persistence vectors**, **staged in-memory shellcode execution**, and **EDR detection telemetry**.
 
@@ -82,13 +89,7 @@ reghive/
 
 ## 🎥 Proof of Concept & Verification
 
-> **Note:** Execution demonstrations and registry telemetry recordings are placed in [`docs/`](docs/) and [`poc/`](poc/).
-
-![RegHive Live Demonstration](docs/demo.gif)
-
-### 📊 Demonstration Artifacts
-- **High-Resolution Terminal Capture:** [`docs/preview.png`](docs/preview.png)
-- **High-Definition Demo Video:** [`docs/demo.mp4`](docs/demo.mp4)
+The replacement demonstration will correlate one registry event with its detection telemetry and label the lab environment, timing, and data source.
 
 ---
 
